@@ -65,7 +65,7 @@
             "Released": null
         }
     ],
-    "Hit": "2230",
+    "Hit": "2251",
     "Audiences": [
         {
             "Id": "ANONYMOUS",
@@ -101,7 +101,7 @@
     },
     "rolePass": true,
     "Category": {
-        "Name": "BIOS\/UEFI",
+        "Name": "BIOS",
         "Classify": "dl-category-bios",
         "ID": "5AC6A815-321D-440E-8833-B07A93E0428C"
     }
