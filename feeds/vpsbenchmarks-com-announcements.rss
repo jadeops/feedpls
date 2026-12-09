@@ -5,6 +5,16 @@
 <description><![CDATA[vpsbenchmarks.com Announcements]]></description>
 <link>https://www.vpsbenchmarks.com/announcements</link>
 <item>
+<pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+<title>Arct Cloud launches New York location.</title>
+<description><![CDATA[
+        New York is now available in the Arct Cloud console. The new region runs at Equinix NY5 in Secaucus, New Jersey, and offers seven General Purpose VPS sizes for US East Coast deployments.
+The $7.99/month entry plan includes 1 vCPU, 2 GB of RAM, 25 GB of NVMe storage and 5 TB of monthly outbound transfer. For larger applications, the $24.49/month plan includes 4 vCPUs, 8 GB of RAM and 80 GB of NVMe storage. The largest configuration offers 16... (continued)
+
+      ]]></description>
+<link>https://www.vpsbenchmarks.com/announcements/arct-cloud-launches-new-york-location-01</link>
+</item>
+<item>
 <pubDate>Tue, 24 Nov 2026 00:00:00 +0000</pubDate>
 <title>tenma.cloud: new Swiss provider with 6 locations and DDoS protection</title>
 <description><![CDATA[
@@ -205,17 +215,6 @@ I ran four Hyperscaler... (continued)
 
       ]]></description>
 <link>https://www.vpsbenchmarks.com/announcements/vpsb-hyperscalers-arm-vs-amd-compute-instances--01</link>
-</item>
-<item>
-<pubDate>Fri, 26 Jun 2026 00:00:00 +0000</pubDate>
-<title>Arct Cloud Launches Performance-Focused VPS Hosting</title>
-<description><![CDATA[
-        Arct Cloud has launched as a VPS provider following the 2026 rebrand of ThorNode Cloud, a cloud infrastructure project originally started in January 2024.
-Built by an engineering-led team specialized in low-latency and performance-sensitive infrastructure, Arct Cloud is designed for users who need more than a generic virtual server. The platform focuses on developers, startups, crypto-native teams, forex traders, trading infrastructure operators, self-hosters, and businesses running workloads where CPU consistency, disk speed, network quality, and fast technical response matter.
-Arct... (continued)
-
-      ]]></description>
-<link>https://www.vpsbenchmarks.com/announcements/arct_cloud-arct-cloud-launches-performance-focused-vps-hosting-01</link>
 </item>
 </channel>
 </rss>
