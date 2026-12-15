@@ -5,6 +5,17 @@
 <description><![CDATA[vpsbenchmarks.com Announcements]]></description>
 <link>https://www.vpsbenchmarks.com/announcements</link>
 <item>
+<pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+<title>ZYNOO joins VPSBenchmarks with KVM VPS in Bulgaria and the US</title>
+<description><![CDATA[
+        ZYNOO, a UAE-based web hosting provider established in 2021, has joined VPSBenchmarks. The company offers shared hosting, Linux and Windows VPS, and dedicated servers across Europe and North America.
+ZYNOO operates its own network under AS200307 and maintains company-owned hardware in European data centers. Its VPS infrastructure uses AMD EPYC, AMD Ryzen, and Intel Xeon Gold processors, along with KVM virtualization and NVMe storage configured in RAID arrays.
+The Linux VPS lineup consists of six plans, ranging from 1 vCPU,... (continued)
+
+      ]]></description>
+<link>https://www.vpsbenchmarks.com/announcements/zynoo-joins-vpsbenchmarks-with-kvm-vps-in-bulgaria-and-the-us-01</link>
+</item>
+<item>
 <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
 <title>Arct Cloud launches New York location.</title>
 <description><![CDATA[
@@ -204,17 +215,6 @@ The Premium Network is intended for applications that benefit from increased net
 
       ]]></description>
 <link>https://www.vpsbenchmarks.com/announcements/vpslab-introduces-10-gbps-premium-network-upgrade-for-linux-vps-windows-rdp-and-storage-vps-01</link>
-</item>
-<item>
-<pubDate>Fri, 10 Jul 2026 00:00:00 +0000</pubDate>
-<title>Hyperscalers ARM vs AMD Compute Instances </title>
-<description><![CDATA[
-        By mid-2026, every major hyperscaler runs a production ARM line. AWS Graviton5 (Neoverse-V3) powers M9g instances. Azure Cobalt 100 (Neoverse-N2) ships in Dpsv6, with a Cobalt 200 preview (Neoverse-V3) promising up to 50% better CPU. Google Cloud Axion splits across N4A (Neoverse-N3, mainstream) and C4A (Neoverse-V2, heavy). Oracle OCI Ampere A4 (Ampere-1a) targets the low-cost segment. The Arm cloud is no longer an experiment: it is an infrastructure tier.
-CPU Performance: Four ARM Plans, Measured
-I ran four Hyperscaler... (continued)
-
-      ]]></description>
-<link>https://www.vpsbenchmarks.com/announcements/vpsb-hyperscalers-arm-vs-amd-compute-instances--01</link>
 </item>
 </channel>
 </rss>
