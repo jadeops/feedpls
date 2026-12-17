@@ -5,6 +5,17 @@
 <description><![CDATA[vpsbenchmarks.com Announcements]]></description>
 <link>https://www.vpsbenchmarks.com/announcements</link>
 <item>
+<pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+<title>Adapt Cloud joins VPSBenchmarks with adjustable CPU shares and dedicated physical cores</title>
+<description><![CDATA[
+        Adapt Cloud, a hosting service developed by US-based AdaptGroup LLC, began offering virtual servers in October 2026. It operates in eight cities across seven countries on three continents.
+VPS customers can adjust the monthly price by choosing a CPU share of 20%, 40%, 60%, 80% or 100% without changing the vCPU count, RAM, storage or data transfer allowance.
+For example, the Frankfurt A5 plan on AMD Ryzen includes 2 vCPUs, 4 GB of RAM, 60 GB of SSD storage and... (continued)
+
+      ]]></description>
+<link>https://www.vpsbenchmarks.com/announcements/adapt-cloud-joins-vpsbenchmarks-with-adjustable-cpu-shares-and-dedicated-physical-cores-01</link>
+</item>
+<item>
 <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
 <title>ZYNOO joins VPSBenchmarks with KVM VPS in Bulgaria and the US</title>
 <description><![CDATA[
@@ -204,17 +215,6 @@ The substantive change is the query optimizer.... (continued)
 
       ]]></description>
 <link>https://www.vpsbenchmarks.com/announcements/scalahosting-partners-with-mariadb-foundation-and-moves-its-fleet-to-mariadb-118-01</link>
-</item>
-<item>
-<pubDate>Sat, 25 Jul 2026 00:00:00 +0000</pubDate>
-<title>VPSLab Introduces 10 Gbps Premium Network Upgrade for Linux VPS, Windows RDP, and Storage VPS</title>
-<description><![CDATA[
-        VPSLab has introduced an optional Premium Network upgrade for customers requiring higher network throughput for bandwidth-intensive VPS hosting workloads.
-The new network option provides a 10 Gbps uplink with 15 TB of monthly data transfer and is available as an add-on for eligible VPS services during the ordering process.
-The Premium Network is intended for applications that benefit from increased network capacity, including large file transfers, media streaming, backup synchronization, content distribution, software repositories, and other workloads with sustained bandwidth... (continued)
-
-      ]]></description>
-<link>https://www.vpsbenchmarks.com/announcements/vpslab-introduces-10-gbps-premium-network-upgrade-for-linux-vps-windows-rdp-and-storage-vps-01</link>
 </item>
 </channel>
 </rss>
