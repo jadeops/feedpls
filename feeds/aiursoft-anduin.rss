@@ -5,6 +5,12 @@
 <description><![CDATA[aiursoft.com News (Anduin OS)]]></description>
 <link>https://news.aiursoft.com/</link>
 <item>
+<pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+<title>AnduinOS 2.0.7 &amp; 2.1.1 Redesigned Installer, Native BitTorrent, and Resource Protection</title>
+<description><![CDATA[AnduinOS 2.0.7 LTS and AnduinOS 2.1.1 are now available for both AMD64 and ARM64. This release focuses on real world desktop polish, security, dual boot reliability, and responsiveness under load. AnduinOS 2.0.7 continues the long term support line on Ubuntu 26.04 LTS and GNOME 5...]]></description>
+<link>https://news.aiursoft.com/post/2026/12/17/anduin-os-2-0-7-2-1-1-redesigned-installer-native-bittorrent-yubikey</link>
+</item>
+<item>
 <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
 <title>Meet the New Docs Assistant on docs.anduinos.com</title>
 <description><![CDATA[Hey everyone, We just rolled out a new Docs Assistant in the bottom right corner of docs.anduinos.com . Before anyone worries: this lives strictly on the documentation website. Nothing is being added to AnduinOS itself—no desktop AI popups, no telemetry, no bloat. Why we built it...]]></description>
@@ -57,12 +63,6 @@
 <title>FAQ for AnduinOS</title>
 <description><![CDATA[Why choose GNOME over KDE for your project? For AnduinOS the real question is which platform minimizes the total engineering cost of building and maintaining the distribution I want. AnduinOS is based on Ubuntu, and Ubuntu itself is heavily GNOME oriented, so by staying on GNOME ...]]></description>
 <link>https://news.aiursoft.com/post/2026/09/20/faq-for-anduin</link>
-</item>
-<item>
-<pubDate>Sat, 22 Aug 2026 00:00:00 +0000</pubDate>
-<title>AnduinOS 2.0.2 Is Now Available</title>
-<description><![CDATA[We are excited to announce the official release of AnduinOS 2.0.2 . This is one of the most substantial updates to AnduinOS 2 so far. It introduces a new native installer, Btrfs based recovery, dedicated tools for drivers and Secure Boot, improved hardware and virtual machine sup...]]></description>
-<link>https://news.aiursoft.com/post/2026/08/22/anduinos-202-is-now-available</link>
 </item>
 </channel>
 </rss>
