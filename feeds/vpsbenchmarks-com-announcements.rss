@@ -5,6 +5,15 @@
 <description><![CDATA[vpsbenchmarks.com Announcements]]></description>
 <link>https://www.vpsbenchmarks.com/announcements</link>
 <item>
+<pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+<title>TradoxVPS: Trading VPS in Six Locations</title>
+<description><![CDATA[
+        TradoxVPS is a US-based VPS provider focused on traders. Launched in 2025, it offers KVM servers powered by AMD Ryzen 9 9950X processors, DDR5 memory and NVMe storage. Its six locations serve traders seeking low-latency access to markets. Customers can choose Windows Server or Ubuntu and run platforms such as MetaTrader, NinjaTrader and Sierra Chart.
+
+      ]]></description>
+<link>https://www.vpsbenchmarks.com/announcements/tradoxvps-trading-vps-in-six-locations-01</link>
+</item>
+<item>
 <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
 <title>Adapt Cloud joins VPSBenchmarks with adjustable CPU shares and dedicated physical cores</title>
 <description><![CDATA[
@@ -204,17 +213,6 @@ Performance VPS is built on current-generation AMD EPYC processors with NVMe SSD
 
       ]]></description>
 <link>https://www.vpsbenchmarks.com/announcements/contabo-launches-a-new-vps-portfolio-core-performance-and-max-performance-01</link>
-</item>
-<item>
-<pubDate>Tue, 28 Jul 2026 00:00:00 +0000</pubDate>
-<title>ScalaHosting Partners with MariaDB Foundation and Moves Its Fleet to MariaDB 11.8</title>
-<description><![CDATA[
-        ScalaHosting is upgrading the database layer across its managed cloud VPS fleet from MariaDB 10.11 to MariaDB 11.8, and has joined MariaDB Foundation as a Gold Sponsor. Both are Long Term Support releases; 11.8 has been generally available since June 2025 and is maintained through June 2028. The upgrade is handled as part of the managed service, with no migration or application changes on the customer side.
-Where the performance difference shows up
-The substantive change is the query optimizer.... (continued)
-
-      ]]></description>
-<link>https://www.vpsbenchmarks.com/announcements/scalahosting-partners-with-mariadb-foundation-and-moves-its-fleet-to-mariadb-118-01</link>
 </item>
 </channel>
 </rss>
