@@ -5,6 +5,12 @@
 <description><![CDATA[aiursoft.com News (Anduin OS)]]></description>
 <link>https://news.aiursoft.com/</link>
 <item>
+<pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+<title>Try AnduinOS 2 Pro Completely Free for 30 Days — Our Public Preview Is Open</title>
+<description><![CDATA[AnduinOS 2 Pro, a new optional add-on featuring Full-Disk Encryption, an independent Recovery Environment, and signed Offline Updates, is now available for free during a public preview running through February 1, 2027. Users can activate a 30-day trial on real hardware using the code 11111-11111-11111-11111 without payment or account creation. The base AnduinOS 2 remains free and open-source, ensuring no feature lockouts after the trial period ends. This preview allows testers to verify critical...]]></description>
+<link>https://news.aiursoft.com/post/2026/12/22/try-andoynos-2-pro-completely-free-for-30-days</link>
+</item>
+<item>
 <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
 <title>AnduinOS 2.0.7 &amp; 2.1.1 Redesigned Installer, Native BitTorrent, and Resource Protection</title>
 <description><![CDATA[AnduinOS 2.0.7 LTS and AnduinOS 2.1.1 are now available for both AMD64 and ARM64. This release focuses on real world desktop polish, security, dual boot reliability, and responsiveness under load. AnduinOS 2.0.7 continues the long term support line on Ubuntu 26.04 LTS and GNOME 5...]]></description>
@@ -57,12 +63,6 @@
 <title>AnduinOS 2.0.3: Dracut, Control Panel, Voice Input and a Refactored Installer</title>
 <description><![CDATA[We are pleased to announce AnduinOS 2.0.3 , available now for AMD64 PCs and compatible ARM64 UEFI systems. This release makes AnduinOS easier to set up, manage, and recover. A new Control Panel brings system tools together, private voice typing adds another way to work, and the i...]]></description>
 <link>https://news.aiursoft.com/post/2026/09/20/anduin-os-2-0-3-dracut-control-panel-voice-input-and-refactored-installer</link>
-</item>
-<item>
-<pubDate>Sun, 20 Sep 2026 00:00:00 +0000</pubDate>
-<title>FAQ for AnduinOS</title>
-<description><![CDATA[Why choose GNOME over KDE for your project? For AnduinOS the real question is which platform minimizes the total engineering cost of building and maintaining the distribution I want. AnduinOS is based on Ubuntu, and Ubuntu itself is heavily GNOME oriented, so by staying on GNOME ...]]></description>
-<link>https://news.aiursoft.com/post/2026/09/20/faq-for-anduin</link>
 </item>
 </channel>
 </rss>
