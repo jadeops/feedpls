@@ -7,61 +7,61 @@
 <item>
 <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
 <title>Try AnduinOS 2 Pro Completely Free for 30 Days — Our Public Preview Is Open</title>
-<description><![CDATA[AnduinOS 2.0.7 LTS and 2.1.1 introduce a new GTK 4 installer and native BitTorrent client, alongside the launch of AnduinOS 2 Pro. This optional tier offers Full-Disk Encryption, a dedicated Recovery Environment, and signed Offline Updates. Recognizing the feature's critical nature, the team is offering a free 30-day public preview through February 1, 2027, using the code 11111-11111-11111-11111. The base AnduinOS 2 remains free and open-source, with no lock-in after the preview period. Users ca...]]></description>
+<description><![CDATA[AnduinOS 2.0.7 LTS and 2.1.1 introduce a new GTK 4 installer and native BitTorrent client, alongside the launch of AnduinOS 2 Pro. This optional tier offers Full-Disk Encryption, an independent Recovery Environment, and signed Offline Updates. To gather real-world feedback, the project is offering a free 30-day public preview through February 1, 2027, ensuring the core OS remains free and open-source.]]></description>
 <link>https://news.aiursoft.com/post/2026/12/22/try-anduinos-2-pro-completely-free-for-30-days</link>
 </item>
 <item>
 <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
 <title>AnduinOS 2.0.7 &amp; 2.1.1 Redesigned Installer, Native BitTorrent, and Resource Protection</title>
-<description><![CDATA[AnduinOS 2.0.7 LTS and 2.1.1 are now available for AMD64 and ARM64, focusing on desktop polish, security, and dual-boot reliability. Key updates include a new torrent downloader, automatic resource protection for better performance under load, and faster shutdown times. The release introduces smarter Windows dual-booting via UEFI BootNext to prevent BitLocker issues and automatic hardware clock alignment. Additional features include YubiKey sign-in modes, discrete graphics launching for dual-GPU...]]></description>
+<description><![CDATA[AnduinOS 2.0.7 LTS and 2.1.1 are now available, featuring a new installer, torrent downloader, and enhanced desktop resource protection for faster shutdowns. These releases also improve dual-boot reliability with Windows via UEFI BootNext and include security updates like YubiKey sign-in modes. Users can update existing installations via APT or download new media from the official website.]]></description>
 <link>https://news.aiursoft.com/post/2026/12/17/anduin-os-2-0-7-2-1-1-redesigned-installer-native-bittorrent-yubikey</link>
 </item>
 <item>
 <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
 <title>Meet the New Docs Assistant on docs.anduinos.com</title>
-<description><![CDATA[Aiursoft has launched a new Docs Assistant on docs.anduinos.com, a self-hosted, open-source tool designed to help users navigate AnduinOS documentation. The assistant is strictly web-based, ensuring no additional bloat or telemetry is added to the operating system itself. It provides context-aware, cited answers with clickable source links and operates in a guest mode that allows up to four questions per fifteen minutes without requiring an account. Powered by the open-source DocsViewer, the fea...]]></description>
+<description><![CDATA[Aiursoft has introduced a new Docs Assistant on docs.anduinos.com, featuring context-aware search and cited answers to improve documentation navigation. The tool is strictly web-based, open source, and self-hosted, ensuring no additional bloat or third-party trackers are added to AnduinOS. Users can access the assistant in guest mode with limited queries or sign in for higher usage limits.]]></description>
 <link>https://news.aiursoft.com/post/2026/12/10/meet-the-new-docs-assistant-on-docs-anduinos-com</link>
 </item>
 <item>
 <pubDate>Thu, 19 Nov 2026 00:00:00 +0000</pubDate>
 <title>AnduinOS Future Blueprint - Pro and Server</title>
-<description><![CDATA[AnduinOS introduces two new editions: Pro and Server. AnduinOS Pro targets secure, air-gapped environments by combining Secure Boot, disk encryption, and a rollback-capable root partition. It features an independent recovery environment and official offline update packages, ensuring system resilience. While Pro is a paid, open-source (GPLv3) product, AnduinOS Server remains free for enterprise use, focusing on throughput with a minimal interface and ext4 default. Both editions share code with th...]]></description>
+<description><![CDATA[AnduinOS introduces two new editions: AnduinOS Pro, a paid open-source version featuring Secure Boot, disk encryption, and offline updates for secure environments, and AnduinOS Server, a free, throughput-optimized build for enterprise use. Both share core code with the base system but offer distinct configurations, with previews expected before 2027.]]></description>
 <link>https://news.aiursoft.com/post/2026/11/19/anduin-os-future-blueprint-pro-and-server-2</link>
 </item>
 <item>
 <pubDate>Wed, 18 Nov 2026 00:00:00 +0000</pubDate>
 <title>AnduinOS 2.1.0 Arrives with Ubuntu 26.10 and GNOME 51</title>
-<description><![CDATA[AnduinOS 2.1.0 brings Ubuntu 26.10, GNOME 51, and Linux 7.3 to AMD64 and ARM64 as an early-adopter release requiring a fresh install, while 2.0.6 LTS offers the same desktop, installer, and recovery improvements on Ubuntu 26.04 and GNOME 50. Both add persistent app icon choices, an optional top window layout menu, offline Parakeet v3 dictation, better mirror fallback, Chinese mirror options, automatic restore restarts, and a Secure Boot firmware update fix.]]></description>
+<description><![CDATA[AnduinOS 2.1.0 introduces Ubuntu 26.10, GNOME 51, and Linux 7.3 for early adopters, while AnduinOS 2.0.6 LTS offers the same desktop enhancements on a stable Ubuntu 26.04 base for general users. Both releases feature improved installation tools, persistent appearance settings, and offline dictation support via Parakeet v3. Users can download either version for AMD64 and ARM64 architectures from the official website.]]></description>
 <link>https://news.aiursoft.com/post/2026/11/18/anduin-os-2-1-0-arrives-with-ubuntu-26-10-and-gnome-51</link>
 </item>
 <item>
 <pubDate>Sun, 25 Oct 2026 00:00:00 +0000</pubDate>
 <title>An Update to the AnduinOS Privacy Statement</title>
-<description><![CDATA[AnduinOS has updated its privacy statement to clarify that its website retains access logs—including IP addresses and request details—for 120 days to monitor security and investigate issues. This change documents existing practices and adds no operating-system telemetry. Using AnduinOS or running package updates does not send activity reports, though Cloudflare and third-party repositories may process network data under their own policies.]]></description>
+<description><![CDATA[AnduinOS has revised its privacy statement to clarify that website access logs, retained for 120 days for security monitoring, are distinct from the operating system itself. The update emphasizes that AnduinOS remains free of telemetry, meaning normal use and software updates do not send activity reports to the company. This change corrects previous wording to ensure transparency about necessary network logging while affirming that the OS does not track user behavior.]]></description>
 <link>https://news.aiursoft.com/post/2026/10/25/update-anduinos-privacy-statement</link>
 </item>
 <item>
 <pubDate>Sun, 25 Oct 2026 00:00:00 +0000</pubDate>
 <title>AnduinOS 2.0.5: Welcome, Agents! A New Bootloader and Better Secure Boot Support</title>
-<description><![CDATA[AnduinOS 2.0.5 adds optional coding-agent setup, a maintained boot stack for fresh installations, and clearer Secure Boot guidance. It also introduces three Chinese Shuangpin layouts, Fluent unlock-screen styling, and a GNOME desktop profile. Installation improvements include earlier keyboard selection and ext4 partition shrinking, alongside optional snapshot cleanup and a Flathub mirror choice. Existing users can update normally; installer changes require new media.]]></description>
+<description><![CDATA[AnduinOS 2.0.5 introduces optional coding-agent setup, a new boot stack for fresh installs, and enhanced Secure Boot recovery. The update also adds three Chinese Shuangpin input layouts, a GNOME desktop profile, and a consistent Fluent unlock screen. Existing users can upgrade via the standard software updater, while new installations require updated media for the latest installer improvements.]]></description>
 <link>https://news.aiursoft.com/post/2026/10/25/anduinos-205-agents-new-bootloader-secure-boot-support</link>
 </item>
 <item>
 <pubDate>Mon, 12 Oct 2026 00:00:00 +0000</pubDate>
 <title>Development Update: Disk Encryption &amp; Anduin 2.1.0 Delayed</title>
-<description><![CDATA[AnduinOS 2.1.0 and disk encryption support are delayed after Ubuntu 26.10 removed Btrfs support from its signed GRUB, threatening to make AnduinOS unbootable. The team is weighing a disk-layout redesign or building and maintaining its own signed GRUB, but both require substantial resources. There is no release timeline yet; development continues, with reliability and security taking priority.]]></description>
+<description><![CDATA[AnduinOS has delayed its 2.1.0 release and disk encryption support due to Ubuntu 26.10 removing Btrfs support from its signed GRUB bootloader. This change threatens the system's bootability and complicates encryption plans, forcing the team to evaluate significant redesigns or build their own signed GRUB. While no specific timeline is available yet, the project prioritizes reliability and security over release schedules.]]></description>
 <link>https://news.aiursoft.com/post/2026/10/12/development-update-disk-encryption-and-anduin-2-1-0-delayed</link>
 </item>
 <item>
 <pubDate>Sat, 03 Oct 2026 00:00:00 +0000</pubDate>
 <title>AnduinOS 2.0.4: Rescue Center, a New GRUB Theme, and a More Complete Installer</title>
-<description><![CDATA[AnduinOS 2.0.4 is now available for AMD64 and compatible ARM64 UEFI systems, bringing a new Rescue Center for offline recovery, an optional branded GRUB theme, and a clearer, more accessible installer. The release also improves installation-media verification, boot repair, driver handling, and system reliability, fixes a Rufus ISO-mode issue, and updates desktop icons for new installations. Existing users can upgrade through APT; new media is needed for the updated Live environment and recovery ...]]></description>
+<description><![CDATA[AnduinOS 2.0.4 introduces a new Rescue Center for offline system recovery, including file export, password resets, and guided boot repair for supported UEFI installations. The release also features an optional HyperFluent GRUB theme, a redesigned installation interface with improved diagnostics, and fixes for installation media reliability and driver updates. Available for AMD64 and ARM64 UEFI systems, this update enhances both the initial setup experience and post-install maintenance capabilities.]]></description>
 <link>https://news.aiursoft.com/post/2026/10/03/anduinos-2-0-4-rescue-center-new-grub-theme-more-complete-installer</link>
 </item>
 <item>
 <pubDate>Sun, 20 Sep 2026 00:00:00 +0000</pubDate>
 <title>AnduinOS 2.0.3: Dracut, Control Panel, Voice Input and a Refactored Installer</title>
-<description><![CDATA[AnduinOS 2.0.3 is now available for AMD64 and ARM64 systems, introducing a unified Control Panel for streamlined system management and a new Factory Reset feature that preserves user data by default. The release adds local voice typing powered by whisper.cpp, offering private, offline dictation with live transcription. Installation improvements include a redesigned manual partition editor for better coexistence with Windows and configurable Swap sizing. Under the hood, the OS migrates to Dracut ...]]></description>
+<description><![CDATA[AnduinOS 2.0.3 introduces a unified Control Panel for streamlined system management, local voice typing via whisper.cpp, and a flexible installer for dual-boot setups. This release also implements Dracut for a simpler boot process and enhances recovery options with Btrfs snapshot support for both system and user data. Available for AMD64 and ARM64, the update improves overall usability and system maintenance.]]></description>
 <link>https://news.aiursoft.com/post/2026/09/20/anduin-os-2-0-3-dracut-control-panel-voice-input-and-refactored-installer</link>
 </item>
 </channel>
