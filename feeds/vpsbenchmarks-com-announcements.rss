@@ -5,6 +5,15 @@
 <description><![CDATA[vpsbenchmarks.com Announcements]]></description>
 <link>https://www.vpsbenchmarks.com/announcements</link>
 <item>
+<pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
+<title>BlastVPS releases Ryzen 9 9950X in Canada</title>
+<description><![CDATA[
+        BlastVPS announced its VPS in Canada will now feature AMD Ryzen 9 9950X. Prices start at $10.99/mo for 2 cores, 4GB RAM and 40GB storage.
+
+      ]]></description>
+<link>https://www.vpsbenchmarks.com/announcements/blastvps-releases-ryzen-9-9950x-in-canada-01</link>
+</item>
+<item>
 <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
 <title>TradoxVPS: Trading VPS in Six Locations</title>
 <description><![CDATA[
@@ -202,17 +211,6 @@ The Full Infrastructure... (continued)
 
       ]]></description>
 <link>https://www.vpsbenchmarks.com/announcements/vpslab-launches-vps-reseller-infrastructure-program-with-white-label-hosting-and-api-provisioning-01</link>
-</item>
-<item>
-<pubDate>Thu, 13 Aug 2026 00:00:00 +0000</pubDate>
-<title>Contabo Launches a New VPS Portfolio: Core, Performance, and Max Performance</title>
-<description><![CDATA[
-        Contabo has restructured its VPS product range into three separate lines: Core VPS, Performance VPS, and Max Performance VPS. 
-Core VPS runs on Contabo's existing infrastructure and is sized for workloads without high compute demands - web hosting, CMS deployments, email and file servers, development environments, and backup tasks. 
-Performance VPS is built on current-generation AMD EPYC processors with NVMe SSD storage as standard across all configurations and network bandwidth up to 1 Gbit/s per instance. It is suited to... (continued)
-
-      ]]></description>
-<link>https://www.vpsbenchmarks.com/announcements/contabo-launches-a-new-vps-portfolio-core-performance-and-max-performance-01</link>
 </item>
 </channel>
 </rss>
