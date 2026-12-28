@@ -5,6 +5,12 @@
 <description><![CDATA[aiursoft.com News (Anduin OS)]]></description>
 <link>https://news.aiursoft.com/</link>
 <item>
+<pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
+<title>How AnduinOS Uses uresourced to Keep the Desktop Responsive Under Heavy Load</title>
+<description><![CDATA[AnduinOS 2.0.7 LTS and 2.1.1 introduce default desktop resource protection using uresourced, cgroup v2, and systemd-oomd to maintain system interactivity under heavy load. This three-layer stack guarantees memory for the graphical session, prioritizes the focused application, and manages memory spikes with Zram and disk swap. The update also explains why the MGLRU min_ttl_ms parameter remains at zero, as benchmarks show it prevents premature OOM kills compared to higher values.]]></description>
+<link>https://news.aiursoft.com/post/2026/12/28/how-anduinos-uses-uresourced-to-keep-the-desktop-responsive-under-heavy-load</link>
+</item>
+<item>
 <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
 <title>Try AnduinOS 2 Pro Completely Free for 30 Days — Our Public Preview Is Open</title>
 <description><![CDATA[AnduinOS 2.0.7 LTS and 2.1.1 introduce a new GTK 4 installer and native BitTorrent client, alongside the launch of AnduinOS 2 Pro. This optional tier offers Full-Disk Encryption, an independent Recovery Environment, and signed Offline Updates. To gather real-world feedback, the project is offering a free 30-day public preview through February 1, 2027, ensuring the core OS remains free and open-source.]]></description>
@@ -57,12 +63,6 @@
 <title>AnduinOS 2.0.4: Rescue Center, a New GRUB Theme, and a More Complete Installer</title>
 <description><![CDATA[AnduinOS 2.0.4 introduces a new Rescue Center for offline system recovery, including file export, password resets, and guided boot repair for supported UEFI installations. The release also features an optional HyperFluent GRUB theme, a redesigned installation interface with improved diagnostics, and fixes for installation media reliability and driver updates. Available for AMD64 and ARM64 UEFI systems, this update enhances both the initial setup experience and post-install maintenance capabilities.]]></description>
 <link>https://news.aiursoft.com/post/2026/10/03/anduinos-2-0-4-rescue-center-new-grub-theme-more-complete-installer</link>
-</item>
-<item>
-<pubDate>Sun, 20 Sep 2026 00:00:00 +0000</pubDate>
-<title>AnduinOS 2.0.3: Dracut, Control Panel, Voice Input and a Refactored Installer</title>
-<description><![CDATA[AnduinOS 2.0.3 introduces a unified Control Panel for streamlined system management, local voice typing via whisper.cpp, and a flexible installer for dual-boot setups. This release also implements Dracut for a simpler boot process and enhances recovery options with Btrfs snapshot support for both system and user data. Available for AMD64 and ARM64, the update improves overall usability and system maintenance.]]></description>
-<link>https://news.aiursoft.com/post/2026/09/20/anduin-os-2-0-3-dracut-control-panel-voice-input-and-refactored-installer</link>
 </item>
 </channel>
 </rss>
